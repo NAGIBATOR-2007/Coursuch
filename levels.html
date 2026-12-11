@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог уровней — Backrooms Wiki</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="logo.png">
+</head>
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+                <span class="logo-badge">M.E.G.</span> BACKROOMS WIKI
+            </a>
+
+            <button class="burger-btn" id="burgerBtn" aria-label="Открыть меню">☰</button>
+
+            <nav class="nav" id="navMenu">
+                <a href="index.html" class="nav-link">Главная</a>
+                <a href="levels.html" class="nav-link active">Уровни</a>
+                <a href="level-detail.html" class="nav-link">Уровень 0</a>
+                <a href="entities.html" class="nav-link">Сущности</a>
+                <a href="submit.html" class="nav-link">Отчёт</a>
+            </nav>
+
+            <button class="theme-toggle" id="themeToggle" title="Переключить режим">
+                🌚 Переключить тему
+            </button>
+        </div>
+    </header>
+
+    <button class="floating-tab-btn" id="openDrawerBtn" title="Открыть быструю навигацию">
+        ☰
+    </button>
+
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+    <aside class="side-drawer" id="sideDrawer">
+        <div class="drawer-header">
+            <span class="logo-badge">M.E.G. НАВИГАЦИЯ</span>
+            <button class="drawer-close-btn" id="closeDrawerBtn" title="Закрыть меню">✕</button>
+        </div>
+        <p class="drawer-subtitle">Быстрый переход по базе данных:</p>
+        <nav class="drawer-nav">
+            <a href="index.html" class="drawer-link">Главная</a>
+            <a href="levels.html" class="drawer-link active">Уровни</a>
+            <a href="level-detail.html" class="drawer-link">Уровень 0</a>
+            <a href="entities.html" class="drawer-link">Сущности</a>
+            <a href="submit.html" class="drawer-link">Отчёт</a>
+        </nav>
+        <div class="drawer-footer">
+            <span>ДОСТУП: РАЗРЕШЁН</span>
+            <span>ТЕРМИНАЛ #01</span>
+        </div>
+    </aside>
+
+    <div class="right-edge-zone" id="rightEdgeZone">
+        <div class="noclip-cursor-shape" id="noclipTrigger" title="Сбой реальности... Кликни, чтобы провалиться"></div>
+    </div>
+
+    <div class="meme-drawer" id="memeDrawer" title="Нажмите в любое место или Esc, чтобы вернуться">
+        <img src="meme1.webp" alt="Оладушек" class="meme-fullscreen-img">
+    </div>
+
+    <main>
+        <section class="catalog-header">
+            <div class="container">
+                <h1>Архив известных уровней</h1>
+                <p class="hero-subtitle">
+                    Используйте базу данных M.E.G. для определения вашего текущего местоположения. 
+                    Фильтруйте уровни по классу сложности выживания или ищите по ключевым словам.
+                </p>
+
+                <div class="filter-panel">
+                    <input 
+                        type="text" 
+                        id="levelSearch" 
+                        class="search-input" 
+                        placeholder="Поиск уровня"
+                    >
+
+                    <div class="filter-buttons" id="filterButtons">
+                        <button class="filter-btn active" data-filter="all">Все уровни</button>
+                        <button class="filter-btn" data-filter="safe">Безопасные (Класс 0–1)</button>
+                        <button class="filter-btn" data-filter="danger">Опасные (Класс 4–5)</button>
+                        <button class="filter-btn" data-filter="unknown">Неопределённые</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="levels-section">
+            <div class="container">
+                <div class="cards-grid" id="levelsGrid">
+
+                    <article class="info-card level-card" data-class="safe">
+                        <div>
+                            <span class="badge badge-safe">Класс 1 • Безопасно</span>
+                            <h3>Уровень 0 — «Обучающий»</h3>
+                            <p>Бесконечный лабиринт комнат с влажными жёлтыми коврами и гудящими лампами. Сущностей почти нет, но легко сойти с ума от одиночества.</p>
+                        </div>
+                        <a href="level-detail.html" class="card-link">Открыть досье</a>
+                    </article>
+
+                    <article class="info-card level-card" data-class="safe">
+                        <div>
+                            <span class="badge badge-safe">Класс 1 • Обитаемо</span>
+                            <h3>Уровень 1 — «Обитаемая зона»</h3>
+                            <p>Огромный индустриальный склад с бетонными стенами и туманом. Здесь находятся основные базы M.E.G. и ящики с припасами.</p>
+                        </div>
+                        <a href="level-detail.html" class="card-link">Открыть досье</a>
+                    </article>
+
+                    <article class="info-card level-card" data-class="danger">
+                        <div>
+                            <span class="badge badge-danger">Класс 5 • Смертельно</span>
+                            <h3>Уровень «Веселье» =)</h3>
+                            <p>Ярко раскрашенные комнаты для детских праздников с конфетти и тортами. Выглядит мило, но это ловушка Тусовщиков. Не верьте надписям со смайликами =)</p>
+                        </div>
+                        <a href="level-detail.html" class="card-link">Открыть досье</a>
+                    </article>
+
+                    <article class="info-card level-card" data-class="danger">
+                        <div>
+                            <span class="badge badge-danger">Класс 5 • Заражение сущностями</span>
+                            <h3>Уровень ! — «Беги, чтобы выжить»</h3>
+                            <p> Больничный коридор длиной около 10 километров, залитый тревожным красным светом аварийных ламп.</p>
+                        </div>
+                        <a href="level-detail.html" class="card-link">Открыть досье</a>
+                    </article>
+
+                    <article class="info-card level-card" data-class="unknown">
+                        <div>
+                            <span class="badge badge-warning">Класс ? • Неопределённый</span>
+                            <h3>Уровень 37 — «Бассейны»</h3>
+                            <p>Гигантский комплекс соединяющихся комнат, облицованных белой плиткой и заполненных тёплой водой. Место отдыха, но в глубоких зонах можно заблудиться.</p>
+                        </div>
+                        <a href="level-detail.html" class="card-link">Открыть досье</a>
+                    </article>
+
+                    <article class="info-card level-card" data-class="unknown">
+                        <div>
+                            <span class="badge badge-warning">Класс ? • Неопределённый</span>
+                            <h3>Уровень 999 — «Остров пустоты»</h3>
+                            <p>Бесконечный безжизненный пляж из тёмно-серого песка и гальки, уходящий в густой туман.</p>
+                        </div>
+                        <a href="level-detail.html" class="card-link">Открыть досье</a>
+                    </article>
+
+                </div>
+
+                <div id="noResultsMessage" class="no-results" style="display: none;">
+                    ⚠️ По вашему запросу уровни в архиве M.E.G. не найдены. Попробуйте изменить фильтр.
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>© 2026 Архив M.E.G. (Backrooms Wiki)</p>
+            <p class="footer-note">Статус соединения: <span>СТАБИЛЬНО</span></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

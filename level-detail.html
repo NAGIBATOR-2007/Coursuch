@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Уровень 0: «Обучающий» — Backrooms Wiki</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="logo.png">
+
+</head>
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+                <span class="logo-badge">M.E.G.</span> BACKROOMS WIKI
+            </a>
+
+            <button class="burger-btn" id="burgerBtn" aria-label="Открыть меню">☰</button>
+
+            <nav class="nav" id="navMenu">
+                <a href="index.html" class="nav-link">Главная</a>
+                <a href="levels.html" class="nav-link">Уровни</a>
+                <a href="level-detail.html" class="nav-link active">Уровень 0</a>
+                <a href="entities.html" class="nav-link">Сущности</a>
+                <a href="submit.html" class="nav-link">Отчёт</a>
+            </nav>
+
+            <button class="theme-toggle" id="themeToggle" title="Переключить режим">
+                🌚 Переключить тему
+            </button>
+        </div>
+    </header>
+
+    <button class="floating-tab-btn" id="openDrawerBtn" title="Открыть быструю навигацию">
+        ☰
+    </button>
+
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+    <aside class="side-drawer" id="sideDrawer">
+        <div class="drawer-header">
+            <span class="logo-badge">M.E.G. НАВИГАЦИЯ</span>
+            <button class="drawer-close-btn" id="closeDrawerBtn" title="Закрыть меню">✕</button>
+        </div>
+        <p class="drawer-subtitle">Быстрый переход по базе данных:</p>
+        <nav class="drawer-nav">
+            <a href="index.html" class="drawer-link">Главная</a>
+            <a href="levels.html" class="drawer-link">Уровни</a>
+            <a href="level-detail.html" class="drawer-link active">Уровень 0</a>
+            <a href="entities.html" class="drawer-link">Сущности</a>
+            <a href="submit.html" class="drawer-link">Отчёт</a>
+        </nav>
+        <div class="drawer-footer">
+            <span>ДОСТУП: РАЗРЕШЁН</span>
+            <span>ТЕРМИНАЛ #01</span>
+        </div>
+    </aside>
+
+    <div class="right-edge-zone" id="rightEdgeZone">
+        <div class="noclip-cursor-shape" id="noclipTrigger" title="Сбой реальности... Кликни, чтобы провалиться"></div>
+    </div>
+
+    <div class="meme-drawer" id="memeDrawer" title="Нажмите в любое место или Esc, чтобы вернуться">
+        <img src="meme1.webp" alt="Оладушек" class="meme-fullscreen-img">
+    </div>
+
+    <main>
+        <div class="container detail-layout">
+
+            <aside class="sidebar-left">
+                <div class="dossier-box">
+                    <h3>Содержание</h3>
+                    <ul class="toc-list">
+                        <li><a href="#desc">1. Описание среды</a></li>
+                        <li><a href="#tabs-section">2. База данных (Вкладки)</a></li>
+                        <li><a href="#audio-log">3. Перехваченный лог</a></li>
+                        <li><a href="#survival-tips">4. Памятка странника</a></li>
+                    </ul>
+                </div>
+            </aside>
+
+            <article class="dossier-main">
+                <div class="dossier-box">
+                    <div class="dossier-header">
+                        <span class="badge badge-safe">АРХИВНАЯ ЗАПИСЬ #000</span>
+                        <h1>Уровень 0 — «Обучающий»</h1>
+                    </div>
+
+                    <section id="desc" class="article-block">
+                        <h2>1. Описание среды</h2>
+                        <p>
+                            Уровень 0 представляет собой нелинейное пространство, напоминающее подсобные помещения 
+                            старого торгового центра или офисного здания 1990-х годов. Все комнаты имеют одинаковый набор признаков:
+                        </p>
+                        <ul class="styled-list">
+                            <li>Изношенный ковролин горчичного цвета, пропитанный сырой жидкостью неизвестного происхождения.</li>
+                            <li>Обои с однообразным геометрическим узором моно-жёлтого оттенка.</li>
+                            <li>Люминесцентные лампы дневного света, издающие непрерывное гудение на частоте 60 Гц.</li>
+                        </ul>
+                        <p>
+                            Компас и GPS здесь полностью бесполезны: если пройти по прямой линии и вернуться назад, 
+                            вы окажетесь в совершенно другом наборе комнат.
+                        </p>
+                    </section>
+
+                    <section id="tabs-section" class="article-block">
+                        <h2>2. Оперативные данные</h2>
+                        
+                        <div class="tabs-nav">
+                            <button class="tab-btn active" data-tab="tab-entities">Сущности</button>
+                            <button class="tab-btn" data-tab="tab-entrances">Входы и выходы</button>
+                            <button class="tab-btn" data-tab="tab-colonies">Базы и аванпосты</button>
+                        </div>
+
+                        <div class="tab-content active" id="tab-entities">
+                            <p>
+                                На Уровне 0 практически отсутствуют подтверждённые сущности, однако зафиксирован 
+                                <strong>эффект изоляции</strong>: двое людей, попавших сюда одновременно, не могут увидеть друг друга. 
+                                Если вы слышите шаги — это, скорее всего, галлюцинация от гула ламп.
+                            </p>
+                        </div>
+
+                        <div class="tab-content" id="tab-entrances">
+                            <p><strong>Входы:</strong> Случайный ноу-клип (выпадение) за пределы реальности. Чаще всего происходит в старых коридорах или на скучных лекциях.</p>
+                            <p><strong>Выходы:</strong> Пролом в стене ведёт на Уровень 1. Стеклянная дверь с надписью «Выход» иногда переносит в Манильскую комнату.</p>
+                        </div>
+
+                        <div class="tab-content" id="tab-colonies">
+                            <p>
+                                Из-за пространственных аномалий создание постоянных поселений невозможно. 
+                                Единственное известное место встречи — <strong>Манильская комната</strong>, где M.E.G. оставляет базовые руководства для новичков.
+                            </p>
+                        </div>
+                    </section>
+
+\                    <section id="audio-log" class="article-block">
+                        <h2>3. Расшифровка диктофона (Находка #14-Б)</h2>
+                        <blockquote class="log-quote">
+                            «День третий... или пятый? Часы встали. Ковёр чавкает под кроссовками, гул ламп сверлит череп. 
+                            На стене кто-то нацарапал стрелку и надпись "Не верь красным шарам". Заряда телефона осталось 4%, 
+                            ловит только странный Wi-Fi без интернета с названием Backrooms_Free...»
+                        </blockquote>
+                    </section>
+
+                    <section id="survival-tips" class="article-block">
+                        <h2>4. Краткая памятка</h2>
+                        <p>
+                            Главный враг на Уровне 0 — не монстры, а паника и обезвоживание. Сохраняйте спокойствие, 
+                            помечайте пройденные комнаты и ищите лестничные пролёты или вентиляционные шахты для перехода на Уровень 1.
+                        </p>
+                    </section>
+                </div>
+            </article>
+
+            <aside class="sidebar-right">
+                <div class="dossier-box survival-card">
+                    <h3>Сложность выживания</h3>
+                    <div class="survival-class">
+                        <span class="class-num">КЛАСС 1</span>
+                        <span class="class-desc">Безопасно • Стабильно • Мало сущностей</span>
+                    </div>
+
+                    <div class="meta-info">
+                        <div class="meta-row">
+                            <span>Освещение:</span>
+                            <strong>Постоянное (лампы)</strong>
+                        </div>
+                        <div class="meta-row">
+                            <span>Температура:</span>
+                            <strong>+21 °C (душно)</strong>
+                        </div>
+                        <div class="meta-row">
+                            <span>Припасы:</span>
+                            <strong>Крайне редко</strong>
+                        </div>
+                        <div class="meta-row">
+                            <span>Рассудок:</span>
+                            <strong>Риск снижения</strong>
+                        </div>
+                    </div>
+
+                    <a href="levels.html" class="btn btn-primary" style="display: block; text-align: center; margin-top: 20px;">
+                        ← Все уровни
+                    </a>
+                </div>
+            </aside>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>© 2026 Архив M.E.G. (Backrooms Wiki)</p>
+            <p class="footer-note">Статус соединения: <span>СТАБИЛЬНО</span></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

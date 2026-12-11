@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бестиарий сущностей — Backrooms Wiki</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="logo.png">
+
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+                <span class="logo-badge">M.E.G.</span> BACKROOMS WIKI
+            </a>
+
+            <button class="burger-btn" id="burgerBtn" aria-label="Открыть меню">☰</button>
+
+            <nav class="nav" id="navMenu">
+                <a href="index.html" class="nav-link">Главная</a>
+                <a href="levels.html" class="nav-link">Уровни</a>
+                <a href="level-detail.html" class="nav-link">Уровень 0</a>
+                <a href="entities.html" class="nav-link active">Сущности</a>
+                <a href="submit.html" class="nav-link">Отчёт</a>
+            </nav>
+
+            <button class="theme-toggle" id="themeToggle" title="Переключить режим">
+                🌚 Переключить тему
+            </button>
+        </div>
+    </header>
+
+    <button class="floating-tab-btn" id="openDrawerBtn" title="Открыть быструю навигацию">
+        ☰
+    </button>
+
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+    <aside class="side-drawer" id="sideDrawer">
+        <div class="drawer-header">
+            <span class="logo-badge">M.E.G. НАВИГАЦИЯ</span>
+            <button class="drawer-close-btn" id="closeDrawerBtn" title="Закрыть меню">✕</button>
+        </div>
+        <p class="drawer-subtitle">Быстрый переход по базе данных:</p>
+        <nav class="drawer-nav">
+            <a href="index.html" class="drawer-link">Главная</a>
+            <a href="levels.html" class="drawer-link">Уровни</a>
+            <a href="level-detail.html" class="drawer-link">Уровень 0</a>
+            <a href="entities.html" class="drawer-link active">Сущности</a>
+            <a href="submit.html" class="drawer-link">Отчёт</a>
+        </nav>
+        <div class="drawer-footer">
+            <span>ДОСТУП: РАЗРЕШЁН</span>
+            <span>ТЕРМИНАЛ #01</span>
+        </div>
+    </aside>
+
+        <div class="right-edge-zone" id="rightEdgeZone">
+        <div class="noclip-cursor-shape" id="noclipTrigger" title="Сбой реальности... Кликни, чтобы провалиться"></div>
+    </div>
+
+    <div class="meme-drawer" id="memeDrawer" title="Нажмите в любое место или Esc, чтобы вернуться">
+        <img src="meme1.webp" alt="Оладушек" class="meme-fullscreen-img">
+    </div>
+
+    <main>
+        <section class="catalog-header">
+            <div class="container">
+                <h1>Бестиарий Закулисья</h1>
+                <p class="hero-subtitle">
+                    Обитатели уровней, зафиксированные полевыми агентами Б.И.Г. При визуальном контакте 
+                    немедленно сверьтесь с протоколом выживания.
+                </p>
+            </div>
+        </section>
+
+        <section class="levels-section">
+            <div class="container">
+                                <div class="cards-grid">
+
+                    <article class="info-card">
+                        <div>
+                            <img src="smiler.jpg" alt="Улыбающийся" style="width: 100%; height: 180px; object-fit: cover; border-radius: 8px; margin-bottom: 14px;">
+                            <span class="badge badge-danger">Сущность #3 • Высокая угроза</span>
+                            <h3>Улыбающиеся</h3>
+                            <p>Враждебные создания, чьи тела полностью сливаются с темнотой. В мрачных коридорах видны только их светящиеся белые глаза и широкая жуткая улыбка.</p>
+                        </div>
+                        <button class="card-link modal-open-btn" data-title="Протокол встречи: Улыбающийся" data-protocol="1. Не бегите спиной вперёд. 2. Поддерживайте зрительный контакт и медленно отступайте к свету. 3. Бросьте включённый фонарик в сторону и уходите.">
+                            Протокол встречи →
+                        </button>
+                    </article>
+
+                    <article class="info-card">
+                        <div>
+                            <img src="partygoers.png" alt="Тусовщик" style="width: 100%; height: 180px; object-fit: cover; border-radius: 8px; margin-bottom: 14px;">
+                            <span class="badge badge-danger">Сущность #67 • Смертельно</span>
+                            <h3>Тусовщики</h3>
+                            <p>Высокие двуногие существа с гладкой жёлтой кожей и нарисованной красной улыбкой. Заманивают странников, редактируя записи в архиве Б.И.Г. =)</p>
+                        </div>
+                        <button class="card-link modal-open-btn" data-title="Протокол встречи: Тусовщик" data-protocol="1. Не подходите к одиноким красным воздушным шарам. 2. Не доверяйте текстам со смайликом =). 3. Избегайте прямого контакта.">
+                            Протокол встречи →
+                        </button>
+                    </article>
+
+                    <article class="info-card">
+                        <div>
+                            <img src="skin-stealer.jpg" alt="Кожекрад" style="width: 100%; height: 180px; object-fit: cover; border-radius: 8px; margin-bottom: 14px;">
+                            <span class="badge badge-warning">Сущность #10 • Средняя угроза</span>
+                            <h3>Кожекрады</h3>
+                            <p>Крупные гуманоиды, способные маскироваться под обычных людей. Вычисляются по странной походке, бледности и бессвязным повторениям чужих фраз.</p>
+                        </div>
+                        <button class="card-link modal-open-btn" data-title="Протокол встречи: Кожекрад" data-protocol="1. Задайте встречному контрольный вопрос. 2. Обратите внимание на прозрачную кровь при ранении. 3. Держите дистанцию.">
+                            Протокол встречи →
+                        </button>
+                    </article>
+
+                    <article class="info-card">
+                        <div>
+                            <img src="hound.jpg" alt="Гончая" style="width: 100%; height: 180px; object-fit: cover; border-radius: 8px; margin-bottom: 14px;">
+                            <span class="badge badge-danger">Сущность #8 • Агрессивны</span>
+                            <h3>Гончие</h3>
+                            <p>Четвероногие гуманоидные существа с длинными чёрными волосами и острыми когтями. Чрезвычайно быстры при обнаружении жертвы.</p>
+                        </div>
+                        <button class="card-link modal-open-btn" data-title="Протокол встречи: Гончая" data-protocol="1. Посмотрите существу прямо в глаза — зрительный контакт ненадолго останавливает Гончую. 2. Не поворачивайтесь спиной и медленно отступайте.">
+                            Протокол встречи →
+                        </button>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="modal-overlay" id="protocolModal" style="display: none;">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h3 id="modalTitle">Протокол встречи</h3>
+                <button class="modal-close" id="modalCloseBtn">✕</button>
+            </div>
+            <p id="modalText" class="modal-body-text"></p>
+            <button class="btn btn-primary" id="modalOkBtn" style="margin-top: 20px;">Понятно, принял к сведению</button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>© 2026 Архив M.E.G. (Backrooms Wiki)</p>
+            <p class="footer-note">Статус соединения: <span>СТАБИЛЬНО</span></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Backrooms Wiki — База данных M.E.G.</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="logo.png">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+                <span class="logo-badge">M.E.G.</span> BACKROOMS WIKI
+            </a>
+
+            <button class="burger-btn" id="burgerBtn" aria-label="Открыть меню">☰</button>
+
+            <nav class="nav" id="navMenu">
+                <a href="index.html" class="nav-link active">Главная</a>
+                <a href="levels.html" class="nav-link">Уровни</a>
+                <a href="level-detail.html" class="nav-link">Уровень 0</a>
+                <a href="entities.html" class="nav-link">Сущности</a>
+                <a href="submit.html" class="nav-link">Отчёт</a>
+            </nav>
+
+            <button class="theme-toggle" id="themeToggle" title="Переключить режим">
+                🌚 Переключить тему
+            </button>
+        </div>
+    </header>
+
+    <button class="floating-tab-btn" id="openDrawerBtn" title="Открыть быструю навигацию">
+        ☰
+    </button>
+
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+    <aside class="side-drawer" id="sideDrawer">
+        <div class="drawer-header">
+            <span class="logo-badge">M.E.G. НАВИГАЦИЯ</span>
+            <button class="drawer-close-btn" id="closeDrawerBtn" title="Закрыть меню">✕</button>
+        </div>
+        <p class="drawer-subtitle">Быстрый переход по базе данных:</p>
+        <nav class="drawer-nav">
+            <a href="index.html" class="drawer-link active">Главная</a>
+            <a href="levels.html" class="drawer-link">Уровни</a>
+            <a href="level-detail.html" class="drawer-link">Уровень 0</a>
+            <a href="entities.html" class="drawer-link">Сущности</a>
+            <a href="submit.html" class="drawer-link">Отчёт</a>
+        </nav>
+        <div class="drawer-footer">
+            <span>ДОСТУП: РАЗРЕШЁН</span>
+            <span>ТЕРМИНАЛ #01</span>
+        </div>
+    </aside>
+
+    <div class="right-edge-zone" id="rightEdgeZone">
+        <div class="noclip-cursor-shape" id="noclipTrigger" title="Сбой реальности... Кликни, чтобы провалиться"></div>
+    </div>
+
+    <div class="meme-drawer" id="memeDrawer" title="Нажмите в любое место или Esc, чтобы вернуться">
+        <img src="meme1.webp" alt="Оладушек" class="meme-fullscreen-img">
+    </div>
+>
+
+
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="warning-banner">
+                    ⚠️ ВНИМАНИЕ: Если вы провалились сквозь реальность - дело дрянь. Однако данный гайд поможет вам выжить в лиминальном пространстве и вернуться домой, чтобы дальше решать матан
+                </div>
+                <h1>Добро пожаловать в Закулисье!</h1>
+                <p class="hero-subtitle">
+                    Если сегодня утром вы встали не с той ноги, вам перешел дорогу черный кот, или просто сегодня неблагоприятный день 
+                    для вашего знака зодиака, и вам не посчасливилось попасть в самый настоящий бэкрумс - бесконечный лабиринт сырых ковров, 
+                    моно-жёлтых обоев и гудящих люминесцентных ламп - то не стоит беспокоиться, ведь перед вами инструкция, как победить это место 
+                    и вернуться в родной любимый МИРЭА.
+                    
+                    Так как информации очень много, исследователи сняли короткое видео для начинающих:
+                </p>
+            </div>
+        </section>
+
+        <section class="video-trigger-section">
+            <div class="container">
+                <div class="video-preview-card" id="openVideoBtn" title="Нажмите, чтобы воспроизвести запись VHS">
+                    <img src="images.jpg" alt="Запись с камеры наблюдения M.E.G." class="video-preview-img">
+                    
+                    <div class="video-preview-overlay">
+                        <div class="play-circle-btn">▶</div>
+                        <span class="video-caption">VHS_ARCHIVE_00.MP4 • НАЖМИТЕ ДЛЯ ПРОСМОТРА</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="fullscreen-video-modal" id="videoModal">
+            <button class="video-close-btn" id="closeVideoBtn" title="Закрыть видео (Esc)">✕ Закрыть запись</button>
+            <video id="backroomsVideoPlayer" class="fullscreen-video-element" controls playsinline>
+                <source src="video.mp4" type="video/mp4">
+                Ваш браузер не поддерживает воспроизведение видео.
+            </video>
+        </div>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>© 2026 Архив M.E.G. (Backrooms Wiki)</p>
+            <p class="footer-note">Статус соединения: <span>СТАБИЛЬНО</span></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

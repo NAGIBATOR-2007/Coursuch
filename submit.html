@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Отправить отчёт в архив — Backrooms Wiki</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="logo.png">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+                <span class="logo-badge">M.E.G.</span> BACKROOMS WIKI
+            </a>
+
+            <button class="burger-btn" id="burgerBtn" aria-label="Открыть меню">☰</button>
+
+            <nav class="nav" id="navMenu">
+                <a href="index.html" class="nav-link">Главная</a>
+                <a href="levels.html" class="nav-link">Уровни</a>
+                <a href="level-detail.html" class="nav-link">Уровень 0</a>
+                <a href="entities.html" class="nav-link">Сущности</a>
+                <a href="submit.html" class="nav-link active">Отчёт</a>
+            </nav>
+
+            <button class="theme-toggle" id="themeToggle" title="Переключить режим">
+                🌚 Переключить тему
+            </button>
+        </div>
+    </header>
+
+    <button class="floating-tab-btn" id="openDrawerBtn" title="Открыть быструю навигацию">
+        ☰
+    </button>
+
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+    <aside class="side-drawer" id="sideDrawer">
+        <div class="drawer-header">
+            <span class="logo-badge">M.E.G. НАВИГАЦИЯ</span>
+            <button class="drawer-close-btn" id="closeDrawerBtn" title="Закрыть меню">✕</button>
+        </div>
+        <p class="drawer-subtitle">Быстрый переход по базе данных:</p>
+        <nav class="drawer-nav">
+            <a href="index.html" class="drawer-link">Главная</a>
+            <a href="levels.html" class="drawer-link">Уровни</a>
+            <a href="level-detail.html" class="drawer-link">Уровень 0</a>
+            <a href="entities.html" class="drawer-link">Сущности</a>
+            <a href="submit.html" class="drawer-link active">Отчёт</a>
+        </nav>
+        <div class="drawer-footer">
+            <span>ДОСТУП: РАЗРЕШЁН</span>
+            <span>ТЕРМИНАЛ #01</span>
+        </div>
+    </aside>
+   
+    <div class="right-edge-zone" id="rightEdgeZone">
+        <div class="noclip-cursor-shape" id="noclipTrigger" title="Сбой реальности... Кликни, чтобы провалиться"></div>
+    </div>
+
+    <div class="meme-drawer" id="memeDrawer" title="Нажмите в любое место или Esc, чтобы вернуться">
+        <img src="meme1.webp" alt="Оладушек" class="meme-fullscreen-img">
+    </div>
+
+    <main>
+        <section class="catalog-header">
+            <div class="container">
+                <h1>Терминал передачи данных M.E.G.</h1>
+                <p class="hero-subtitle">
+                    Обнаружил что-то, что мы еще не видели? Новый уровень или неизвестная аномалия? Отправляй нам на изучение. 
+                    Сделай вклад в исследование бэкрумса! Справа отображается живой предпросмотр вашей карточки, а ниже сохраняются все отправленные записи.
+                </p>
+            </div>
+        </section>
+
+        <section class="submit-section">
+            <div class="container submit-layout">
+                <div class="dossier-box">
+                    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+                        <h2 style="margin: 0;">Полевой рапорт #5892</h2>
+                    </div>
+
+                    <form id="reportForm" class="report-form">
+                        <div class="form-group">
+                            <label for="agentName">Позывной исследователя *</label>
+                            <input type="text" id="agentName" class="search-input" placeholder="Например: Странник_67" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="levelTitle">Название обнаруженного уровня *</label>
+                            <input type="text" id="levelTitle" class="search-input" placeholder="Например: Уровень 228 - Бесконечный коридор" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="dangerClass">Класс сложности выживания</label>
+                            <select id="dangerClass" class="search-input">
+                                <option value="safe">Класс 1 • Безопасно</option>
+                                <option value="warning">Класс 3 • Нестабильно</option>
+                                <option value="danger">Класс 5 • Смертельно опасно</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="levelDesc">Описание обстановки и аномалий *</label>
+                            <textarea id="levelDesc" class="search-input" rows="4" placeholder="Опишите запах, освещение, наличие сущностей и выходов..." required></textarea>
+                        </div>
+
+                        <div class="form-checkbox">
+                            <input type="checkbox" id="sanityCheck" required>
+                            <label for="sanityCheck">Подтверждаю, что нахожусь в здравом уме и не пил просроченную миндальную воду</label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 10px;">
+                            Зашифровать и отправить в архив
+                        </button>
+                    </form>
+
+                    <div id="formSuccessMsg" class="success-banner" style="display: none;">
+                        ✅ Рапорт принят! Запись сохранена в локальном архиве терминала (см. ниже).
+                    </div>
+                </div>
+
+                <div class="preview-wrapper">
+                    <div class="dossier-box" style="margin-bottom: 20px;">
+                        <h3>Живой предпросмотр:</h3>
+                        <p style="font-size: 0.9rem; color: #bfb488;">Карточка обновляется во время ввода текста</p>
+                    </div>
+
+                    <article class="info-card" id="previewCard">
+                        <div>
+                            <span class="badge badge-safe" id="previewBadge">Класс 1 • Безопасно</span>
+                            <h3 id="previewTitle">Уровень ??? — «Без названия»</h3>
+                            <p id="previewDesc">Здесь появится ваше описание уровня по мере заполнения формы слева...</p>
+                        </div>
+                        <span class="preview-author" id="previewAuthor">Автор: Неизвестный странник</span>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="saved-reports-section" style="margin-top: 50px;">
+            <div class="container">
+                <div class="dossier-box">
+                    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px; margin-bottom: 20px;">
+                        <h2 style="margin: 0;">Перехваченные рапорты (Архив терминала)</h2>
+                        <button type="button" class="filter-btn" id="clearReportsBtn">Очистить архив</button>
+                    </div>
+                    
+                    <div class="cards-grid" id="savedReportsGrid">
+                    </div>
+                    <p id="emptyArchiveText" style="color: #bfb488; font-family: monospace;">
+                        [Архив терминала пуст. Отправьте первый рапорт через форму выше]
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>© 2026 Архив M.E.G. (Backrooms Wiki)</p>
+            <p class="footer-note">Статус соединения: <span>СТАБИЛЬНО</span></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
